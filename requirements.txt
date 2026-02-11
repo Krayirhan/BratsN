@@ -1,0 +1,24 @@
+# Core
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.23.0
+
+# Data Processing
+h5py>=3.8.0
+scikit-learn>=1.2.0
+
+# Visualization
+matplotlib>=3.7.0
+tensorboard>=2.12.0
+tqdm>=4.65.0
+
+# Dataset Download
+kagglehub>=0.2.0
+
+# Notebook
+jupyter>=1.0.0
+ipywidgets>=8.0.0
+
+# Optional (Colab'da zaten yüklü)
+# pyyaml>=6.0
+# python-dotenv>=1.0.0

@@ -1,0 +1,84 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Dataset (çok büyük dosyalar)
+*.h5
+*.hdf5
+data/
+dataset/
+BraTS2020_training_data/
+
+# Checkpoints (büyük model dosyaları)
+checkpoints/*.pth
+*.pth
+*.pt
+*.ckpt
+
+# Checkpoints klasörünü koru ama içini ignore et
+!checkpoints/.gitkeep
+
+# TensorBoard logs
+runs/
+logs/
+
+# Görsel çıktılar (opsiyonel - bunları paylaşmak isteyebilirsiniz)
+# *.png
+# *.jpg
+# *.jpeg
+
+# Geçici dosyalar
+*.tmp
+*.temp
+*.log
+
+# OS specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Kaggle
+.kaggle/
+kaggle.json
+
+# Google Colab
+sample_data/
+
+# Cache
+.cache/
+*.cache
