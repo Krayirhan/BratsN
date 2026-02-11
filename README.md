@@ -1,6 +1,6 @@
 # 🧠 BraTS 2020 Brain Tumor Segmentation - Google Colab
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/BratsN/blob/main/BraTS2020_Colab_Training.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Krayirhan/BratsN/blob/main/BraTS2020_Colab_Training.ipynb)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-ee4c2c.svg)](https://pytorch.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -59,7 +59,7 @@ Model, beyin MRI görüntülerinden tümör bölgelerini başarıyla tespit etme
 
 ```bash
 # Repo'yu klonlayın
-git clone https://github.com/YOUR_USERNAME/BratsN.git
+git clone https://github.com/Krayirhan/BratsN.git
 cd BratsN
 
 # Sanal ortam oluşturun
